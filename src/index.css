@@ -1,0 +1,109 @@
+/* Modern, clean, and fluid styles for Note Saver App */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  background: #f6f8fa;
+  color: #222;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+h1, h2, h3 {
+  font-weight: 700;
+  margin-bottom: 0.5em;
+}
+
+form, .note-list, .note-item {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.07);
+  padding: 2em;
+  margin: 1em 0;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 0.75em 1em;
+  margin-bottom: 1em;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 1em;
+  transition: border 0.2s;
+}
+
+input:focus, textarea:focus {
+  border: 1.5px solid #007aff;
+  outline: none;
+}
+
+button {
+  background: linear-gradient(90deg, #007aff 60%, #00c6fb 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.75em 2em;
+  font-size: 1em;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,122,255,0.08);
+  transition: background 0.2s, transform 0.1s;
+}
+
+button:hover, button:focus {
+  background: linear-gradient(90deg, #0051a8 60%, #0096c7 100%);
+  transform: translateY(-2px) scale(1.03);
+}
+
+.note-list {
+  width: 100%;
+  max-width: 700px;
+}
+
+.note-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+  margin-bottom: 1.5em;
+  border-left: 6px solid #007aff;
+  position: relative;
+  transition: box-shadow 0.2s, border-color 0.2s;
+}
+
+.note-item.urgent {
+  border-color: #ff3b30;
+  box-shadow: 0 4px 24px rgba(255,59,48,0.08);
+}
+
+.note-meta {
+  font-size: 0.95em;
+  color: #888;
+  display: flex;
+  gap: 1em;
+}
+
+.urgency-badge {
+  background: #ff3b30;
+  color: #fff;
+  border-radius: 6px;
+  padding: 0.2em 0.7em;
+  font-size: 0.85em;
+  font-weight: 600;
+  margin-left: 0.5em;
+  letter-spacing: 0.03em;
+}
+
+@media (max-width: 600px) {
+  form, .note-list, .note-item {
+    padding: 1em;
+  }
+  .note-list {
+    max-width: 98vw;
+  }
+}
